@@ -116,7 +116,7 @@ class IntervalsClient:
         """
         return self._post(
             f"/api/v1/activity/{activity_id}/messages",
-            json={"message": message},
+            json={"content": message},
         )
 
     # ------------------------------------------------------------------
